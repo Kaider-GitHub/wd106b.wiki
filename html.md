@@ -18,7 +18,7 @@ jijijijiijiji<br/>
 	af
 	af
 
-![Foo](https://i.imgur.com/t23v2p9.png)
+
 
 </body>
 </html>
@@ -30,3 +30,6 @@ ASCII
 ## Table
 
 1234
+
+## Picture
+![Foo](https://i.imgur.com/t23v2p9.png)
