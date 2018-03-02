@@ -18,7 +18,7 @@ jijijijiijiji<br/>
 	af
 	af
 
-! [Imgur](https://i.imgur.com/t23v2p9.png)
+![Foo](https://i.imgur.com/t23v2p9.png)
 
 </body>
 </html>
