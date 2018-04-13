@@ -46,3 +46,7 @@ __ASCII__
 
 ## Picture
 ![](https://i.imgur.com/t23v2p9.png)
+
+
+## Markdown相關
+[Wiki連結](https://zh.wikipedia.org/wiki/Markdown)
