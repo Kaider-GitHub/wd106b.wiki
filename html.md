@@ -45,4 +45,4 @@ __ASCII__
 1234
 
 ## Picture
-![Imgur](https://i.imgur.com/t23v2p9.png)
+![](https://i.imgur.com/t23v2p9.png)
